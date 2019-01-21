@@ -1,0 +1,1 @@
+Welcome to the RosalinaBot wiki! This is a work in progress. Here, the documentation for RosalinaBot will be hosted.
